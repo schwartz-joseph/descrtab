@@ -4,7 +4,9 @@ d
 d  descrtab automates the loop-and-matrix workflow used to build a
 d  publication-style descriptives table (mean/SD/min/max for continuous
 d  variables, %/n for categorical variables) and writes it directly to
-d  Excel via putexcel.
+d  Excel via putexcel. Optional by() and waves() write one block of
+d  columns per group or per wave of wide longitudinal data, with optional
+d  N and missing rows, group-difference p values, a title and notes.
 d
 d KW: descriptives
 d KW: table
@@ -13,7 +15,7 @@ d KW: putexcel
 d
 d Requires: Stata version 14
 d
-d Distribution-Date: 20260702
+d Distribution-Date: 20261207
 d
 d Author: Joseph A. Schwartz
 d Support: email josephaschwartz01@gmail.com
